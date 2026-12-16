@@ -1,8 +1,8 @@
 # ETL Pipeline Through Web Scraping and API Calling
 
 **Name:** Karthik  
-**PRN:** Add your PRN  
-**Section:** Add your section  
+**PRN:** 250200467  
+**Section:** 2
 **Course:** Foundations of Data Engineering
 
 ## Project overview
